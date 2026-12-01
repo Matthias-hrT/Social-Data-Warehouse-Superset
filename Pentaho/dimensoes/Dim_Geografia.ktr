@@ -24377,32 +24377,32 @@
       <field>
         <name>nm_uf</name>
         <lookup>nm_uf</lookup>
-        <update>Update</update>
+        <update>Insert</update>
       </field>
       <field>
         <name>nm_municipio</name>
         <lookup>nm_municipio</lookup>
-        <update>Update</update>
+        <update>Insert</update>
       </field>
       <field>
         <name>sg_uf</name>
         <lookup>sg_uf</lookup>
-        <update>Update</update>
+        <update>Insert</update>
       </field>
       <field>
         <name>nm_regiao</name>
         <lookup>nm_regiao</lookup>
-        <update>Update</update>
+        <update>Insert</update>
       </field>
       <field>
         <name>latitude</name>
         <lookup>latitude</lookup>
-        <update>Insert</update>
+        <update>Update</update>
       </field>
       <field>
         <name>longitude</name>
         <lookup>longitude</lookup>
-        <update>Insert</update>
+        <update>Update</update>
       </field>
       <return>
         <name>sk_geografia</name>
